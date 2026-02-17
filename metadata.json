@@ -1,0 +1,7 @@
+{
+  "name": "Sentinel Provider Suite",
+  "description": "A privacy-first, provider-only management application featuring local-first data architecture, AI-driven risk assessment, financial forecasting, and comprehensive safety tools.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
